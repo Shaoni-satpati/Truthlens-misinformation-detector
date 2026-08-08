@@ -62,3 +62,4 @@ Common causes:
 - Paste any headline or claim
 - Get a 0-100 credibility score with a color-coded animated gauge
 - See AI reasoning and flagged red flags (emotional language, missing sources, etc.)
+# Truthlens-misinformation-detector
